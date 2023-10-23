@@ -1,0 +1,175 @@
+\documentclass[a4paper,nobib,justified]{tufte-handout}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+
+\usepackage{array}
+\usepackage{pdfpages}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,%
+    linkcolor=[rgb]{0 0 0.2},%
+    urlcolor=[rgb]{0 0 0.2},%
+    filecolor=[rgb]{0 0 0.2},%
+    citecolor=[rgb]{0 0 0.2},%
+    pdfauthor={Çağrı Çöltekin},%
+}
+\usepackage{siunitx}
+\usepackage{tcolorbox}
+
+\usepackage[citestyle=authoryear,
+            dashed=false,
+            bibstyle=authoryear,
+            maxcitenames=99,
+            maxbibnames=99,
+            minnames=1,
+            url=true,
+            autocite=footnote,
+            backend=biber]{biblatex}
+\addbibresource{\jobname.bib}
+
+\usepackage{qrcode}
+\usepackage{etoolbox}
+\newtoggle{print}
+\togglefalse{print}
+%\toggletrue{print}
+
+\pagestyle{empty}
+
+\setlength{\parskip}{0.2ex}
+\setlength{\parindent}{0em}
+
+\title{Data Structures and Algorithms for CL 3}
+\date{Course syllabus, winter semester 2022--2023}
+
+\makeatletter
+\renewcommand*{\@tufte@marginnote@justification}{\RaggedRight}
+\renewcommand*{\@tufte@sidenote@justification}{\RaggedRight}
+\makeatother
+
+\begin{document}
+\fancyfoot[RE,RO]{\footnotesize Updated: \today} 
+\maketitle
+
+\section{Course Description}
+
+
+This programming course provides an introduction to algorithms
+and data structures that are commonly used in computational linguistics,
+such as string distance measures,
+data structures for approximate string search,
+and finite state automata and related algorithms.
+The course is driven by assignments where participants implement
+these algorithms and data structures in small, but practical, applications.
+
+\marginnote{
+    \begin{tcolorbox}[halign=flush left,fontupper=\footnotesize]
+
+		Visit \href{https://dsacl3-2022.github.io/}{the course web page}
+    for more detailed and up-to-date information on the course contents.
+  \end{tcolorbox}
+}
+
+The course language is English.
+
+\section{Prerequisites}
+
+The students should be fluent in programming,
+either able to program in Python,
+or capable of learning by themselves in a short time.
+Some familiarity with (computational) linguistics is also assumed.
+
+For the ISCL students, the above requirements are covered
+in modules ISCL-BA-04 and ASW-BA-02.
+
+\section{Recommended literature}
+
+% TODO: proper cite command (somehow broken with tufte-latex)
+\begin{itemize}[leftmargin=0ex]
+  \item[~]Michael T. Goodrich, Roberto Tamassia, Michael H. Goldwasser (2013)
+    \emph{Data Structures and Algorithms in Python}
+    (electronic version available through university library)
+  \item[~]Daniel Jurafsky and James H. Martin (2009)
+  \emph{Speech and Language Processing:
+   An Introduction to Natural Language Processing,
+   Computational Linguistics, and Speech Recognition}.
+   Pearson Prentice Hall, second edition.\sidenote{%
+    Chapters from 3rd edition draft are available at
+    \url{http://web.stanford.edu/~jurafsky/slp3/}.}
+\end{itemize}
+
+\section{Course work and evaluation}
+
+The coursework is worth 12 ECTS.
+Your grade will be determined based on a final exam (\SI{70}{\percent})
+and a project (\SI{30}{\percent}) at the end of the course. 
+Completing the weekly assignments is required to pass the class.
+Both assignments and projects can be done in pairs.
+However, you are not allowed to pair with the same assignment partner twice.%
+\sidenote[][-15mm]{
+  The following grade scale will be used to determine your final grade.\\
+  \begin{tcolorbox}[halign=center]
+    \begin{tabular}{rSc}
+      \toprule
+      Percent & Local & ECTS  \\
+      \midrule
+      $> 96$ & 1.0 & A\\
+      93--96 & 1.3 & A\\
+      89--92 & 1.7 & B\\
+      85--88 & 2.0 & B\\
+      81--84 & 2.3 & C\\
+      77--80 & 2.7 & C\\
+      73--76 & 3.0 & C\\
+      69--72 & 3.3 & D\\
+      65--68 & 3.7 & E\\
+      60--64 & 4.0 & E\\
+      $< 60$ & 5.0 & F\\
+      \bottomrule
+    \end{tabular}
+  \end{tcolorbox}
+}
+
+\section{Online course environment}
+
+We will make use of the utilities offered by Moodle,
+but more importantly 
+we will use \href{http://git-scm.org}{git} version management system
+through \href{https://classroom.github.com}{GitHub classroom} environment
+for distribution and submission of the assignments.
+You are required to register the course space on Moodle.%
+\sidenote{\scriptsize\url{https://moodle.zdv.uni-tuebingen.de/course/view.php?id=2833}.}
+The information on online lectures will be posted in this course space.
+\emph{Please also make sure to obtain
+a \href{https://github.com}{GitHub} account,
+and complete the `beginning of semester survey' on Moodle.}%
+\sidenote{\scriptsize\url{https://moodle.zdv.uni-tuebingen.de/mod/feedback/view.php?id=149526}.}
+
+\section{Academic conduct}
+
+You are encouraged to discuss your class work with others,
+do research on the Internet and use other sources for knowledge and inspiration.
+However, unless stated/cited explicitly, 
+all the coursework you submit should be your own work.
+You are required to cite any source you have used.
+If you `borrow' code that is crucial
+for the solution of an assignment or a project, you will lose points.
+Not indicating the source of external code is plagiarism.
+
+Plagiarism or any other form of academic misconduct will not be treated lightly.
+
+\section{Practical information}
+
+\begin{tabular}{lp{0.9\linewidth}}
+  Instructor & Çağrı Çöltekin
+               $\langle$\texttt{ccoltekin@sfs.uni-tuebingen.de}$\rangle$\\
+  Office hours & Mon 16:00--17:00\\
+  Time & Mon 14:00--16:00 
+      \& Wed 14:00--16:00 
+      \& Fri 14:00--18:00\\
+  Location & online\\
+  Course web page & \url{https://dsacl3-2022.github.io/}\\
+\end{tabular}
+
+\end{document}
